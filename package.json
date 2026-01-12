@@ -1,0 +1,12 @@
+{  
+  "name": "com.lederycore.jsonhelper",  
+  "version": "0.1.0",  
+  "displayName": "Json Helper",  
+  "description": "This utility enhances the built-in Unity JsonUtility by improving compatibility with C# containers, such as Dictionaries, Lists. and etc..",  
+  "unity": "6000.3",  
+  "author": 
+  {  
+    "name": "LederyCore",  
+    "email": "lesb060500@gmail.com"
+  }  
+}  
