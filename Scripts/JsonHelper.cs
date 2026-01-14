@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using System.Text;
 
 namespace LederyCore.Utilities.JsonHelper
 {
@@ -13,6 +14,7 @@ namespace LederyCore.Utilities.JsonHelper
 
         public static string Serialize<T>(List<T> list, bool prettyPrint = false)
         {
+
             if (list == null || list.Count == 0) return "[]";
 
             // 각 요소를 JSON으로 변환
